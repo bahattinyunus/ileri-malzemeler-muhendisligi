@@ -164,3 +164,7 @@ Bu müfredat, malzeme bilimindeki hızlı gelişmelere paralel olarak sürekli g
   <i>Geleceği şekillendiren malzemeleri bugün tasarlayın ve simüle edin.</i><br>
   <b>İleri Malzemeler Akademisi © 2026</b>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
